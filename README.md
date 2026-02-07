@@ -1,6 +1,5 @@
 ---
 title: DocsQA
-emoji: 📚
 colorFrom: red
 colorTo: red
 sdk: docker

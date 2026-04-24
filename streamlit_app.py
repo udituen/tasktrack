@@ -28,7 +28,7 @@ def main():
     initialize_session_state()
     
     # Header
-    st.title("DocsQA: Chat with Your Document")
+    st.title("DocsQA: Document Intelligence")
     st.markdown("Upload a document and have a conversation about its contents! (Powered by Qwen)")
     
     # Render UI components
